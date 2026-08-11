@@ -36,6 +36,7 @@ me = TuanHo()
 me.say_hi()
 ```
 
+
 ---
 
 ## 🌐 Connect with Me
@@ -47,7 +48,28 @@ me.say_hi()
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:w.hqtuan0188@gmail.com)
 
 </div>
-
+<table align="center">
+  <tr border="none">
+    <td width="50%" align="center">
+      <p>
+        <img
+          align="center"
+          width="40%"
+          alt="Coding"
+          src="https://raw.githubusercontent.com/hquoctuan/hquoctuan/main/240885248-ff1b5f32-9420-4dde-b2b9-ed2c0aa17459.gif"
+        />
+      </p>
+    </td>
+    <td width="50%" align="center">
+      <img
+        align="center"
+        width="70%"
+        alt="Coding"
+        src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"
+      />
+    </td>
+  </tr>
+</table>
 ---
 
 ## 🛠️ Languages & Tools
@@ -96,6 +118,7 @@ me.say_hi()
 
 
 <div align="center">
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a4a8a,50:0d2d5e,100:0a192f&height=120&section=footer" />
 
